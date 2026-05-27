@@ -1,0 +1,11 @@
+footer{
+    border-top: 1px solid #090D1F;
+    margin-top: 70px;
+    p{
+        padding: 23px 75px ;
+        font-family: Inter;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 24px;
+    }
+}

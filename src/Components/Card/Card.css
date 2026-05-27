@@ -1,0 +1,36 @@
+.card{
+    width: 387.3px;
+    img{
+        width: 100%;
+        height: 240px;
+    }
+    .date{
+        padding: 32px 0 12px 0;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 20px;
+        color: #6941C6;
+    }
+    .title{
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 32px;
+        color: #1A1A1A;
+    }
+    .description{
+        padding-top: 12px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #667085;
+    }
+}
+
+@media screen and (max-width : 992px){
+    .card{
+        width: 83.3vw;
+        img{
+            height: auto;
+        }
+    }
+}

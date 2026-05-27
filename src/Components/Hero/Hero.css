@@ -1,0 +1,72 @@
+.hero{
+    height: 100vh;
+    /* padding: 243px 0; */
+    padding: 40vh 0;
+    h1{
+        text-align: center;
+        font-weight: 600;
+        font-size: 48px;
+        line-height: 60px;
+        letter-spacing: -2%;
+        color: #1A1A1A;
+    }
+    p{
+        text-align: center;
+        padding: 24px 0 40px 0;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 30px;
+        color: #C0C5D0;
+    }
+    
+    form{
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        .email{
+            width: 360px;
+            height: 48px;
+            padding: 12px 14px;
+            border: 1px solid #7F56D9;
+            border-radius: 8px;
+        }
+        .Subscribe{
+            padding: 12px 26px ;
+            background-color: #7F56D9;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 24px;
+        }
+    }
+}
+
+@media screen and (max-width : 992px){
+
+.hero{
+    h1{
+        font-size: 35px;
+        padding: 0 10px;
+    }
+    p{
+        text-align: center;
+        padding: 24px 5px 40px 5px;
+    }
+    
+    form{
+        gap: 10px;
+        .email{
+            width:auto;
+        }
+        .Subscribe{
+            padding: 10px 10px ;
+            font-weight: 400;
+            font-size: 14px;
+        }
+    }
+}
+
+}

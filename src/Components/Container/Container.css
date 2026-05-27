@@ -1,0 +1,24 @@
+
+.container-title{
+    padding: 0 0 56px 70px;
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 32px;
+    color: #1A1A1A;
+}
+.container{
+    width: 89.75vw;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+}
+
+@media screen and (max-width : 992px){
+    .container-title{
+        padding : 0 ;
+        padding-bottom: 56px;
+        text-align: center;
+    }
+}

@@ -1,0 +1,148 @@
+nav{
+    height: 70px;
+    width: 100vw;
+    padding: 0 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #090D1F;
+    background-color: white;
+    position: fixed;
+
+    div{
+        display: flex;
+        gap: 36px;
+
+        h2{
+            font-family: Inter;
+            font-weight: 600;
+            font-size: 20px;
+            line-height: 24px;
+        }
+        ul{
+            display: flex;
+            gap: 30px;
+            li{
+                list-style: none;
+                font-family: Inter;
+                font-weight: 600;
+                font-style: Semi Bold;
+                font-size: 16px;
+                line-height: 24px;
+                &:hover{
+                    color: #7F56D9;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+
+    .bars{
+        display: none;
+    }
+
+    button{
+        padding: 7px 37px;
+        border: none;
+        background-color: #7F56D9;
+        color: white;
+        border-radius: 8px;
+        cursor: pointer;
+        font-family: Inter;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+}
+
+.login-menu , .signup-menu{
+    width: 40.26vw;
+    padding: 60px;
+    position: fixed;
+    z-index: 9;
+    background-color: white;
+    border: 1px solid #7F56D9;
+    border-radius: 24px;
+    top: 117px;
+    left: 408px;
+    h1{
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 35px;
+        line-height: 24px;
+    }
+    .description{
+        padding: 10px 0 24px 0;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 24px;
+        color: #C0C5D0;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        .enter{
+            padding: 12px 16px;
+            border: 1px solid #7F56D9;
+            border-radius: 8px;
+        }
+        .submit{
+            padding: 12px 0;
+            background-color: #7F56D9;
+            color: white;
+            border-radius: 8px;
+            border: none;
+        }
+    }
+    .sign-up{
+        text-align: center;
+        padding: 16px;
+        .click{
+            text-decoration: underline;
+            &:hover{
+                cursor: pointer;
+                color: #7F56D9;
+            }
+        }
+    }
+
+    transform: scale(0);
+    transition: 0.3s all;
+    &.show-sign-in{
+        transform: scale(1);
+    }
+    &.show-sign-up{
+        transform: scale(1);
+    }
+}
+
+
+
+
+@media screen and (max-width : 992px){
+    nav{
+        padding: 0 30px;
+        div{
+            gap: 0;
+            h2{
+                font-weight: 500;
+            }
+            ul{
+                li{
+                    display: none;
+                }
+            }
+        }
+        .bars{
+            /* margin-left: 3; */
+            display: block;
+            cursor: pointer;
+        }
+        button{
+            padding: 7px 10px;
+            font-weight: 400;
+        }
+    }
+}
